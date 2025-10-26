@@ -3,12 +3,14 @@
     <TargetFrameworks>netstandard2.0;net46</TargetFrameworks>
     <OutputType>Library</OutputType>
 	  <PackageId>FreeMote.WebP</PackageId>
-	  <Authors>Jose M. Piñeiro;thomas694;Ulysses Wu</Authors>
+	  <Authors>Jose M. Piñeiro;thomas694;UlyssesWu</Authors>
 	  <Company>UlyssesWu</Company>
 	  <Product>FreeMote</Product>
 	  <RepositoryUrl>https://github.com/UlyssesWu/FreeMote.WebP</RepositoryUrl>
 	  <RepositoryType>git</RepositoryType>
 	  <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+	  <PackageProjectUrl>https://github.com/UlyssesWu/FreeMote.WebP</PackageProjectUrl>
   </PropertyGroup>
 
 	<ItemGroup>

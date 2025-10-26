@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net46</TargetFrameworks>
+    <OutputType>Library</OutputType>
+	  <PackageId>FreeMote.WebP</PackageId>
+	  <Authors>Jose M. Piñeiro;thomas694;Ulysses Wu</Authors>
+	  <Company>UlyssesWu</Company>
+	  <Product>FreeMote</Product>
+	  <RepositoryUrl>https://github.com/UlyssesWu/FreeMote.WebP</RepositoryUrl>
+	  <RepositoryType>git</RepositoryType>
+	  <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<Content CopyToOutputDirectory="PreserveNewest" Include="lib/libwebp_x64.dll" Link="x64/libwebp.dll" Pack="true" PackagePath="build/x64/libwebp.dll" />
+		<Content CopyToOutputDirectory="PreserveNewest" Include="lib/libwebp_x86.dll" Link="x86/libwebp.dll" Pack="true" PackagePath="build/x86/libwebp.dll" />
+		<Content CopyToOutputDirectory="PreserveNewest" Include="lib/libwebpdecoder_x64.dll" Link="x64/libwebpdecoder.dll" Pack="true" PackagePath="build/x64/libwebpdecoder.dll" />
+		<Content CopyToOutputDirectory="PreserveNewest" Include="lib/libwebpdecoder_x86.dll" Link="x86/libwebpdecoder.dll" Pack="true" PackagePath="build/x86/libwebpdecoder.dll" />
+		<Content CopyToOutputDirectory="PreserveNewest" Include="lib/libwebpdemux_x64.dll" Link="x64/libwebpdemux.dll" Pack="true" PackagePath="build/x64/libwebpdemux.dll" />
+		<Content CopyToOutputDirectory="PreserveNewest" Include="lib/libwebpdemux_x86.dll" Link="x86/libwebpdemux.dll" Pack="true" PackagePath="build/x86/libwebpdemux.dll" />
+		<Content Include="lib\FreeMote.WebP.targets">
+			<PackagePath>build</PackagePath>
+			<Pack>true</Pack>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+	  <PackageReference Include="System.Drawing.Common">
+	    <Version>9.0.10</Version>
+	  </PackageReference>
+	</ItemGroup>
+</Project>
